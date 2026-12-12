@@ -1,32 +1,35 @@
-# Returns, Refunds and Warranty – Lanka Gadgets
+# Returns and Exchanges – Lanka Threads
+
+## Size Exchanges
+
+- If an item doesn't fit, you can exchange it for a different size within **7 days** of delivery.
+- The item must be unworn and unwashed, with the original tags still attached.
+- Your **first size exchange is free**: we collect the item and deliver the new size at no charge.
+- After the first exchange, the customer pays the delivery charge for each further exchange.
+- If the size you want is out of stock, you can choose a different item of the same or higher price, or get a refund.
 
 ## Change of Mind Returns
 
-- You can return an item within **7 days** of delivery if you changed your mind.
-- The item must be **unopened**, in its original sealed packaging, with all accessories.
-- The customer pays the return delivery charge.
-- Opened items cannot be returned for change of mind.
+- You can return an item within **7 days** of delivery if you change your mind.
+- The item must be unworn and unwashed, with the original tags still attached.
+- The customer pays the return delivery charge (Rs. 300).
 
-## Defective or Wrong Items
+## Damaged or Wrong Items
 
-- If an item is defective on arrival, or we sent the wrong item, report it within **14 days** of delivery.
-- Send a photo or short video of the problem along with your order number.
-- We collect the item free of charge and send a replacement. If no replacement is in stock, we give a full refund.
+- If an item arrives damaged, or we sent the wrong item, report it within **3 days** of delivery.
+- Send a photo of the problem along with your order number.
+- We collect the item free of charge and send a replacement. If no replacement is available, we give a full refund.
+
+## Items That Cannot Be Returned or Exchanged
+
+- Face masks and other hygiene items
+- Items bought in a sale or with a discount of 30% or more
+- Sarees after the blouse piece has been cut or stitched
+- Items that have been worn, washed or altered
 
 ## Refunds
 
-- Approved refunds are processed within **5–7 working days**.
+- Approved refunds are processed within **5–7 working days** after we receive the returned item.
 - Card payments are refunded to the same card.
 - Cash on delivery and bank transfer orders are refunded by bank transfer. We will ask for your bank account details.
-
-## Warranty
-
-- Each product has its own warranty period, listed in the product catalog.
-- Warranty covers manufacturing defects only. It does not cover physical damage, water damage, or damage from incorrect chargers.
-- To make a warranty claim, contact us with your order number and a description of the problem. Keep your invoice.
-
-## ආපසු භාරදීම් (Returns in Sinhala)
-
-- අදහස වෙනස් වූ විට: භාණ්ඩය ලැබී දින 7ක් ඇතුළත, විවෘත නොකළ තත්ත්වයේ ආපසු දිය හැක.
-- දෝෂ සහිත හෝ වැරදි භාණ්ඩ: දින 14ක් ඇතුළත දැනුම් දෙන්න. අපි නොමිලේ ප්‍රතිස්ථාපනය කරමු.
-- මුදල් ආපසු ගෙවීම: වැඩ කරන දින 5–7ක් ඇතුළත.
+- Delivery charges from the original order are not refunded, unless the item was damaged or wrong.

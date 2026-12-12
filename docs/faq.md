@@ -1,12 +1,13 @@
-# Frequently Asked Questions – Lanka Gadgets
+# Frequently Asked Questions – Lanka Threads
 
 ## About Us
 
-Lanka Gadgets is an online store selling phone accessories, audio products and wearables. We deliver island-wide across Sri Lanka.
+Lanka Threads is an online clothing shop based in Colombo. We sell women's, men's and kids' clothing, including
+batik and handloom items made by local artisans. We deliver island-wide across Sri Lanka.
 
-## Contact and Opening Hours
+## Contact and Support Hours
 
-- Customer support hours: Monday to Saturday, 9:00 AM to 6:00 PM.
+- Customer support hours: Monday to Saturday, 9:00 AM to 7:00 PM.
 - We are closed on Sundays and public holidays.
 - Messages received outside support hours are answered the next working day.
 
@@ -14,32 +15,36 @@ Lanka Gadgets is an online store selling phone accessories, audio products and w
 
 - Credit and debit cards (Visa, Mastercard)
 - Bank transfer
-- Cash on delivery (for orders up to Rs. 50,000)
-- 3-month interest-free installments on selected credit cards, for orders above Rs. 20,000
+- Cash on delivery (for orders up to Rs. 25,000)
+- Koko and Mintpay: pay in 3 interest-free installments, for orders of Rs. 3,000 or more
 
 ## How do I track my order?
 
-After your order is dispatched, you receive an SMS with a tracking number. You can also ask our support agent for your order status using your order number. Order numbers look like `LG-10234`.
+After your order is dispatched, you receive an SMS with a tracking number. You can also ask our support agent for
+your order status using your order number. Order numbers look like `LT-20451`.
 
 ## Can I change or cancel my order?
 
-You can change or cancel your order free of charge **before it is dispatched**. Once dispatched, it cannot be cancelled, but you may be able to return it under our returns policy.
+You can change or cancel your order free of charge **before it is dispatched**. Once it is dispatched, it cannot be
+cancelled, but you may be able to return or exchange it under our returns policy.
 
 ## Do you have a physical shop?
 
-No. We are online only, which helps us keep prices low.
+No. We are online only. You can collect orders from our Colombo 5 warehouse by appointment, Monday to Saturday, 10:00 AM to 5:00 PM.
 
-## Are your products genuine?
+## Do you restock sold-out items?
 
-Yes. All Nova products are sold with an official warranty and an invoice.
+Most items are restocked within 2–3 weeks. Batik and handloom items are hand-made, so some colours may not come back.
 
-## නිතර අසන ප්‍රශ්න (FAQ in Sinhala)
+## Do you offer gift wrapping?
 
-### මගේ ඇණවුම කොහෙද තියෙන්නේ?
-ඇණවුම යැවූ පසු ට්‍රැකින් අංකයක් සහිත SMS එකක් ලැබේ. ඔබේ ඇණවුම් අංකය (උදා: LG-10234) අපගේ සහායක නියෝජිතයාට ලබා දී තත්ත්වය දැනගත හැක.
+Yes. Gift wrapping costs Rs. 250 per item. Add a note at checkout and we will include a hand-written card.
 
-### ගෙවීම් ක්‍රම මොනවාද?
-කාඩ්පත්, බැංකු මාරු කිරීම්, සහ රු. 50,000 දක්වා භාණ්ඩ ලැබුණු පසු මුදල් ගෙවීම (Cash on delivery).
+## How should I wash batik and handloom items?
 
-### සේවා වේලාවන්
-සඳුදා සිට සෙනසුරාදා දක්වා, පෙ.ව. 9:00 සිට ප.ව. 6:00 දක්වා.
+Hand wash them separately in cold water with mild soap and dry them in the shade. The colours may run a little in the
+first few washes, which is normal for natural dyes.
+
+## Do you sell gift vouchers?
+
+Yes. Gift vouchers are available for Rs. 2,500, Rs. 5,000 and Rs. 10,000, and are valid for 6 months.
